@@ -1,13 +1,18 @@
-import type { Element, Root } from "hast";
 import { visit } from "unist-util-visit";
+
+interface HastNode {
+  type: string;
+  tagName?: string;
+  properties?: Record<string, unknown>;
+}
 
 /**
  * Rehype plugin to automatically add target="_blank" and rel="noopener noreferrer"
  * to all external links in markdown content
  */
 export function rehypeExternalLinks() {
-  return (tree: Root) => {
-    visit(tree, "element", (node: Element) => {
+  return (tree: unknown) => {
+    visit(tree as HastNode, "element", (node: HastNode) => {
       if (node.tagName === "a") {
         const href = node.properties?.href as string | undefined;
 
@@ -44,7 +49,13 @@ export function rehypeExternalLinks() {
  */
 function isExternalLink(href: string): boolean {
   // Don't treat these as external
-  if (!href || href.startsWith("/") || href.startsWith("#") || href.startsWith("mailto:") || href.startsWith("tel:")) {
+  if (
+    !href ||
+    href.startsWith("/") ||
+    href.startsWith("#") ||
+    href.startsWith("mailto:") ||
+    href.startsWith("tel:")
+  ) {
     return false;
   }
 
