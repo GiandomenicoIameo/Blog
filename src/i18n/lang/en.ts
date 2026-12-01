@@ -23,8 +23,8 @@ export default {
     nextPost: "Articolo successivo",
   },
   pagination: {
-    prev: "Avanti",
-    next: "Indietro",
+    prev: "Indietro",
+    next: "Avanti",
     page: "Pagina",
   },
   home: {
