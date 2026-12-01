@@ -3,7 +3,7 @@ title: "About"
 description: "A bit about me and this blog."
 ---
 
-AstroPaper is a minimal, accessible and SEO-friendly blog theme built with [Astro](https://astro.build/) and [Tailwind CSS](https://tailwindcss.com/).
+Blamba è un mini blog orientato alla didattica e alla divulgazione. Il suo obiettivo è proporre un'intepretazione e opinione personale sui risultati di ricerche in campo scentifico.
 
 ![Astro Paper](@/assets/images/astropaper-og.jpg)
 
