@@ -23,8 +23,8 @@ export default {
     nextPost: "Articolo successivo",
   },
   pagination: {
-    prev: "Precedente",
-    next: "Successivo",
+    prev: "Avanti",
+    next: "Indietro",
     page: "Pagina",
   },
   home: {
@@ -54,7 +54,7 @@ export default {
     archivesDesc: "All the articles I've archived.",
 
     searchTitle: "Cerca",
-    searchDesc: "Search any article ...",
+    searchDesc: "Digita per cercare ...",
   },
   a11y: {
     skipToContent: "Skip to content",
