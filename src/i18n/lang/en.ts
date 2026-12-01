@@ -3,11 +3,11 @@ import type { UIStrings } from "../types";
 export default {
   nav: {
     home: "Home",
-    posts: "Posts",
-    tags: "Tags",
-    about: "About",
-    archives: "Archives",
-    search: "Search",
+    posts: "Articoli",
+    tags: "Argomenti",
+    about: "Info",
+    archives: "Archivio",
+    search: "Cerca",
   },
   post: {
     publishedAt: "Published at",
@@ -19,8 +19,8 @@ export default {
     backToTop: "Back to top",
     goBack: "Go back",
     editPage: "Edit page",
-    previousPost: "Previous Post",
-    nextPost: "Next Post",
+    previousPost: "Articolo precedente",
+    nextPost: "Articolo successivo",
   },
   pagination: {
     prev: "Prev",
@@ -29,9 +29,9 @@ export default {
   },
   home: {
     socialLinks: "Social Links",
-    featured: "Featured",
-    recentPosts: "Recent Posts",
-    allPosts: "All Posts",
+    featured: "In evidenza",
+    recentPosts: "Articoli recenti",
+    allPosts: "Tutti gli articoli",
   },
   footer: {
     copyright: "Copyright",
