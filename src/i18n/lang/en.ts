@@ -15,17 +15,17 @@ export default {
     sharePostIntro: "Share this post:",
     sharePostOn: "Share this post on {{platform}}",
     sharePostViaEmail: "Share this post via email",
-    tagLabel: "Tags",
+    tagLabel: "Argomenti",
     backToTop: "Back to top",
-    goBack: "Go back",
+    goBack: "Indietro",
     editPage: "Edit page",
     previousPost: "Articolo precedente",
     nextPost: "Articolo successivo",
   },
   pagination: {
-    prev: "Prev",
-    next: "Next",
-    page: "Page",
+    prev: "Precedente",
+    next: "Successivo",
+    page: "Pagina",
   },
   home: {
     socialLinks: "Social Links",
@@ -41,19 +41,19 @@ export default {
     themeWagonUrl: "https://themewagon.com",
   },
   pages: {
-    tagTitle: "Tag",
+    tagTitle: "Argomento",
     tagDesc: "All the articles with the tag",
 
-    tagsTitle: "Tags",
+    tagsTitle: "Argomenti",
     tagsDesc: "All the tags used in posts.",
 
-    postsTitle: "Posts",
+    postsTitle: "Articoli",
     postsDesc: "All the articles I've posted.",
 
-    archivesTitle: "Archives",
+    archivesTitle: "Archivio",
     archivesDesc: "All the articles I've archived.",
 
-    searchTitle: "Search",
+    searchTitle: "Cerca",
     searchDesc: "Search any article ...",
   },
   a11y: {
