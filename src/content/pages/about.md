@@ -1,5 +1,5 @@
 ---
-title: "About"
+title: "Info"
 description: "A bit about me and this blog."
 ---
 
