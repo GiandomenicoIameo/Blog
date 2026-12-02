@@ -9,7 +9,7 @@ Blambda è un mini blog orientato alla didattica e alla divulgazione. Il suo obi
 
 Le spiegazioni non intendono sostituire in alcun modo il lavoro dei ricercatori: servono a chiarire concetti poco chiari emersi durante la lettura e lo studio di un articolo. Per questo, gli articoli qui pubblicati possono contenere imprecisioni, e ogni segnalazione di errore è benvenuta. 
 
-Laddove saranno presenti dimostrazioni matematiche, l'autore ha voluto fornire una versione estesa, con l'aggiunta di passaggi intermedi che molto spesso vengono omessi nei testi originali perché ritenuti evidenti. Le fonti sono sempre indicate al termine di ciascun articolo.
+Dove compaiono dimostrazioni matematiche, gli autori del blog ne propongono una versione estesa, con l'aggiunta di passaggi intermedi che nei testi originali sono spesso omessi perché ritenuti evidenti. Le fonti sono sempre indicate al termine di ciascun articolo.
 
 ## Features
 
