@@ -40,7 +40,11 @@ Per **processori** si intendono le unità fisiche di elaborazione (non le macchi
 
 Diversi processi server possono essere eseguiti su un singolo processore server, quindi non si tratta necessariamente di una mappatura 1:1 tra processi e processori del sistema. Lo stesso vale per i processi client e i processori client.
 
+## Struttura logica di un'applicazione
 
+La progettazione dei sistemi client-server dovrebbe riflettere la struttura logica  dell'applicazione che si sta sviluppando. Un modo di vedere un'applicazione è illustrato nella Figura, che mostra un'applicazione strutturata in tre **strati**: lo **strato presentazione** provvede alla rappresentazione dei dati e a tutte le interazioni con l'utente; lo **strato di elaborazione applicativa** implementa la logica dell'applicazione; infine lo **strato di gestione dei dati** esegue tutte le operazione sulla base di dati. 
+
+Qui il ragionamento prende una svolta: Sommerville afferma che, in un'architettura client-server a tre livelli (*three-tier*), i tre strati sono processi logicamente separati, eseguiti su processori diversi. Poiché, secondo la sua definizione, anche client e server sono processi logici, è possibile interpretare l'affermazione così: ogni strato è un processo logico che, nella comunicazione con gli altri, assume il ruolo di client o di server.
 
 You can organize posts into subdirectories to make content easier to manage. The subdirectory name becomes part of the post URL. For example, `src/content/posts/2025/example-post.md` will be available at `/posts/2025/example-post`.
 
