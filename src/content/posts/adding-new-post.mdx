@@ -11,6 +11,8 @@ tags:
 description: "Un diverso modo di definire l'architettura client-server a tre livelli: componenti logici e non hardware."
 ---
 import ResponsiveTable from '@/components/ResponsiveTable.astro';
+import { Image } from "astro:assets";
+import strati from "@/assets/images/Strati.png";
 
 Il presente articolo intende anzitutto informare il lettore di questa particolare architettura software, inquadrandola correttamente
 nel più generale modello client-server.
@@ -44,15 +46,15 @@ Diversi processi server possono essere eseguiti su un singolo processore server,
 
 La progettazione dei sistemi client-server dovrebbe riflettere la struttura logica  dell'applicazione che si sta sviluppando. 
 
-Un modo di vedere un'applicazione è illustrato nella Figura, che mostra un'applicazione strutturata in tre **strati**: lo **strato presentazione** provvede alla rappresentazione dei dati e a tutte le interazioni con l'utente; lo **strato di elaborazione applicativa** implementa la logica dell'applicazione; infine lo **strato di gestione dei dati** esegue tutte le operazioni sulla base di dati. 
+Un modo di vedere un'applicazione è illustrato nella Figura 1, che mostra un'applicazione strutturata in tre **strati**: lo **strato presentazione** provvede alla rappresentazione dei dati e a tutte le interazioni con l'utente; lo **strato di elaborazione applicativa** implementa la logica dell'applicazione; infine lo **strato di gestione dei dati** esegue tutte le operazioni sulla base di dati. 
 
 <figure>
-  <img
-    src="/Blog/assets/images/Strati.png"
+  <Image
+    src={strati}
     alt="Schema dei tre strati dell'applicazione: presentazione, elaborazione applicativa e gestione dei dati"
   />
   <figcaption class="text-center">
-      Figura 1. I tre strati dell'applicazione
+    Figura 1. I tre strati dell'applicazione
   </figcaption>
 </figure>
 
