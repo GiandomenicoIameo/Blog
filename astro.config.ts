@@ -41,7 +41,6 @@ export default defineConfig({
     processor: unified({
       remarkPlugins: [remarkToc, { heading: "Sommario" }],
 [remarkCollapse, { test: "Sommario", summary: "Apri il sommario" }],
-      ],
       rehypePlugins: [rehypeCallouts, rehypeExternalLinks],
     }),
     shikiConfig: {
