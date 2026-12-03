@@ -39,9 +39,8 @@ export default defineConfig({
   },
   markdown: {
     processor: unified({
-      remarkPlugins: [
-        remarkToc,
-        [remarkCollapse, { test: "Table of contents" }],
+      remarkPlugins: [remarkToc, { heading: "Sommario" }],
+[remarkCollapse, { test: "Sommario", summary: "Apri il sommario" }],
       ],
       rehypePlugins: [rehypeCallouts, rehypeExternalLinks],
     }),
