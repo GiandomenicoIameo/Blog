@@ -39,8 +39,10 @@ export default defineConfig({
   },
   markdown: {
     processor: unified({
-      remarkPlugins: [remarkToc, { heading: "Sommario" }],
-[remarkCollapse, { test: "Sommario", summary: "Apri il sommario" }],
+      remarkPlugins: [
+        [remarkToc, { heading: "Sommario" }],
+        [remarkCollapse, { test: "Sommario", summary: "Apri il sommario" }],
+      ],
       rehypePlugins: [rehypeCallouts, rehypeExternalLinks],
     }),
     shikiConfig: {
