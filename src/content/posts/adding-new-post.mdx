@@ -48,9 +48,11 @@ Un modo di vedere un'applicazione è illustrato nella Figura, che mostra un'appl
 
 Qui il ragionamento prende una svolta: Sommerville afferma che, in un'architettura client-server a tre livelli (*three-tier*), i tre strati sono processi logicamente separati, eseguiti su processori diversi. 
 
-Poiché, secondo la sua definizione, anche client e server sono processi logici, è possibile interpretare l'affermazione così: gli strati rappresentano l'organizzazione logica del codice. Se vengono intesi come processi logicamente separati, ciascuno di essi assume il ruolo di client o di server nella comunicazione con gli altri.
+Da questa affermazione sembra emergere che i tre livelli corrispondano a questi processi logici separati. Secondo la mia interpretazione, quindi, i livelli sono proprio quei processi logici.
 
-A sostegno di questa lettura c'è un passaggio in cui Sommerville afferma che, nei sistemi centralizzati, non è necessario che gli strati siano chiaramente separati. Secondo la mia interpretazione, ciò significa che la separazione è facoltativa: gli strati possono coesistere in un unico programma, e quindi in un unico processo logico, oppure risiedere in processi distinti, eseguiti anche su processori separati. 
+Dal momento che, secondo la definizione di Sommerville, anche client e server sono processi logici, è possibile interpretare l'affermazione in questo modo. Gli strati rappresentano l'organizzazione logica del codice. Quando sono eseguiti come processi logicamente separati, ciascuno di essi costituisce un livello che assume il ruolo di client o di server nella comunicazione con gli altri.
+
+A sostegno di questa lettura c'è un passaggio in cui Sommerville afferma che, nei sistemi centralizzati, non è necessario che gli strati siano chiaramente separati. Secondo la mia interpretazione, ciò significa che la loro separazione in processi è facoltativa: gli strati possono coesistere in un unico programma, e quindi in un unico processo logico, oppure risiedere in processi distinti, eseguiti anche su processori separati.
 
 In un contesto generale, quindi, i livelli vanno intesi come processi logici, mentre gli strati rappresentano l'organizzazione logica del codice.
 
