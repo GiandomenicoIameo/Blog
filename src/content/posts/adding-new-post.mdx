@@ -15,7 +15,7 @@ import ResponsiveTable from '@/components/ResponsiveTable.astro';
 Il presente articolo intende anzitutto informare il lettore di questa particolare architettura software, inquadrandola correttamente
 nel più generale modello client-server.
 
-Verranno poi chiariti alcuni concetti espressi da Sommerville su cui mi sono soffermato maggiormente. Da essi, secondo la mia interpretazione, emerge un'architettura ben diversa da quelle descritte in alcune fonti. Come si vedrà, essa non si limiterà ai sistemi distribuiti, ma troverà impiego anche in quelli centralizzati, ampliando così il suo campo di utilizzo. 
+Verranno poi chiariti alcuni concetti espressi da Sommerville su cui mi sono soffermato maggiormente. Da essi, secondo la mia interpretazione, emerge un'architettura ben diversa da quelle descritte in alcune fonti. Come si vedrà, essa non si limita ai sistemi distribuiti, ma trova impiego anche in quelli centralizzati, ampliando così il suo campo di utilizzo. 
 
 Alla base c'è un diverso modo di intendere i livelli: per Sommerville sono componenti logici, mentre alcune fonti li definiscono componenti hardware.
 
@@ -44,21 +44,23 @@ Diversi processi server possono essere eseguiti su un singolo processore server,
 
 La progettazione dei sistemi client-server dovrebbe riflettere la struttura logica  dell'applicazione che si sta sviluppando. 
 
-Un modo di vedere un'applicazione è illustrato nella Figura, che mostra un'applicazione strutturata in tre **strati**: lo **strato presentazione** provvede alla rappresentazione dei dati e a tutte le interazioni con l'utente; lo **strato di elaborazione applicativa** implementa la logica dell'applicazione; infine lo **strato di gestione dei dati** esegue tutte le operazione sulla base di dati. 
+Un modo di vedere un'applicazione è illustrato nella Figura, che mostra un'applicazione strutturata in tre **strati**: lo **strato presentazione** provvede alla rappresentazione dei dati e a tutte le interazioni con l'utente; lo **strato di elaborazione applicativa** implementa la logica dell'applicazione; infine lo **strato di gestione dei dati** esegue tutte le operazioni sulla base di dati. 
 
 Qui il ragionamento prende una svolta: Sommerville afferma che, in un'architettura client-server a tre livelli (*three-tier*), i tre strati sono processi logicamente separati, eseguiti su processori diversi. 
 
 Resta da capire ora in che rapporto stiano gli strati con i livelli, e cosa siano esattamente questi ultimi.
 
-## Una lettura dei livelli.
+## Una lettura dei livelli
 
-Dalla precedente affermazione sembra emergere che i tre livelli corrispondano a quei tre processi logici separati, secondo la mia interpretazione.
+Dalla precedente affermazione, secondo la mia interpretazione, sembra emergere che i tre livelli corrispondano a quei tre processi logici separati.
 
 Dal momento che, secondo la definizione di Sommerville, anche client e server sono processi logici, è possibile interpretare l'affermazione in questo modo. Gli strati rappresentano l'organizzazione logica del codice. Quando sono eseguiti come processi logicamente separati, ciascuno di essi costituisce un livello che assume il ruolo di client o di server nella comunicazione con gli altri.
 
 A sostegno di questa lettura c'è un passaggio in cui Sommerville afferma che, nei sistemi centralizzati, non è necessario che gli strati siano chiaramente separati. Secondo la mia interpretazione, ciò significa che la loro separazione in processi è facoltativa: gli strati possono coesistere in un unico programma, e quindi in un unico processo logico, oppure risiedere in processi distinti, eseguiti anche su processori separati.
 
 In un contesto generale, quindi, i livelli vanno intesi come processi logici, mentre gli strati rappresentano l'organizzazione logica del codice.
+
+## Sistemi client-server centralizzati.
 
 You can organize posts into subdirectories to make content easier to manage. The subdirectory name becomes part of the post URL. For example, `src/content/posts/2025/example-post.md` will be available at `/posts/2025/example-post`.
 
@@ -76,7 +78,7 @@ src/content/posts/Example Dir/Dummy Post.md   -> mysite.com/posts/example-dir/du
 > [!TIP]
 > Files and directories prefixed with `_` are excluded from routing. Use them for drafts, shared assets, or internal-only content.
 
-## Frontmatter
+## Sistemi client-server distribuiti
 
 Frontmatter is the main place to store metadata about a blog post. It lives at the top of the file in YAML format. Read more about frontmatter and its usage in [Astro documentation](https://docs.astro.build/en/guides/markdown-content/).
 
