@@ -3,7 +3,7 @@ title: "Info"
 description: "A bit about me and this blog."
 ---
 
-Blambda è un mini blog orientato alla didattica e alla divulgazione. Il suo obiettivo è proporre un'intepretazione e opinione personale sui risultati di ricerche in campo scentifico.
+Blambda è un mini blog orientato alla didattica e alla divulgazione. Il suo obiettivo è proporre un'intepretazione e opinione personale sui risultati di ricerche in campo scientifico.
 
 ![Astro Paper](@/assets/images/astropaper-og.jpg)
 
